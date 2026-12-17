@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Hình minh họa laptop</title>
+  <desc id="desc">Minh họa máy tính xách tay màu bạc trên nền xanh nhạt.</desc>
+  <defs>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#bff6ee"/>
+      <stop offset="1" stop-color="#5caea8"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#b9c5d0"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <ellipse cx="360" cy="370" rx="225" ry="28" fill="#163a49" opacity=".18" filter="url(#shadow)"/>
+  <g transform="translate(145 72)">
+    <rect x="53" y="12" width="324" height="226" rx="17" fill="#243746"/>
+    <rect x="65" y="24" width="300" height="202" rx="10" fill="url(#screen)"/>
+    <path d="M66 193c55-50 86-25 128-70s97-62 171-51v154H66z" fill="#0b6969" opacity=".48"/>
+    <circle cx="216" cy="34" r="3" fill="#94a3b8"/>
+    <path d="M0 245c0-7 6-12 13-12h406c8 0 14 5 14 12l-28 37c-3 4-8 6-14 6H42c-6 0-11-2-14-6z" fill="url(#body)" stroke="#97a5b1" stroke-width="2"/>
+    <path d="M181 242h83l8 8h-99z" fill="#8d9ba5"/>
+    <path d="M45 269h348" stroke="#f8fafc" stroke-width="2" opacity=".8"/>
+  </g>
+</svg>

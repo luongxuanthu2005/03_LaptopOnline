@@ -23,7 +23,8 @@ function csrf_field(): string { return '<input type="hidden" name="csrf" value="
 
 function csrf_check(): void
 {
-    if (!hash_equals($_SESSION['csrf'] ?? '', $_POST['csrf'] ?? '')) {
+    $submitted = $_POST['csrf'] ?? '';
+    if (!is_string($submitted) || !hash_equals($_SESSION['csrf'] ?? '', $submitted)) {
         http_response_code(419);
         exit('Phiên làm việc không hợp lệ. Hãy tải lại trang và thử lại.');
     }
